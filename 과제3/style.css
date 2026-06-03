@@ -1,0 +1,53 @@
+/* 과제 폴더 style.css */
+body {
+  margin: 0;
+  padding: 40px 0; /* 상하 여백 */
+  display: flex;
+  flex-direction: column; /* 세로로 나열 */
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: radial-gradient(circle at center, #f5f3f0 0%, #e8e6e1 70%, #d1cfcb 100%);
+  font-family: sans-serif;
+  overflow-y: auto; /* 제목이 길어질 경우 대비해 스크롤 허용 */
+}
+
+canvas {
+  display: block;
+  /* 그림 크기를 더 강조하기 위해 border와 shadow 조절 */
+  border: 12px solid #ffffff; 
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.3);
+  margin-bottom: 30px; /* 그림과 아래 제목 사이 간격 */
+  max-width: 90%; /* 화면보다 크지 않게 조절 */
+  height: auto !important;
+}
+
+.artwork-plaque {
+  background: white;
+  padding: 20px 40px;
+  border-left: 6px solid #1a1a1a;
+  box-shadow: 5px 5px 15px rgba(0,0,0,0.05);
+  text-align: center; /* 텍스트 중앙 정렬 */
+  min-width: 300px;
+}
+
+.plaque-content .title {
+  font-size: 24px;
+  margin: 0 0 5px 0;
+  color: #1a1a1a;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.plaque-content .desc {
+  font-size: 14px;
+  color: #888;
+  margin: 0;
+}
+
+.back-btn {
+  position: fixed; /* 화면 스크롤 시에도 고정 */
+  top: 30px;
+  left: 30px;
+  /* ... 나머지 스타일은 이전과 동일 ... */
+}
